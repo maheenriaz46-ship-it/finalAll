@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hours to Seconds Converter</title>
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Hours to Seconds Converter</h1>
+        <p class="subtitle">Enter hours to convert them to seconds</p>
+        
+        <div class="input-section">
+            <label for="hoursInput">Enter Hours:</label>
+            <input type="number" id="hoursInput" placeholder="Enter number of hours" min="0" step="0.01">
+            <button id="convertBtn">Convert to Seconds </button>
+        </div>
+        
+        <div class="result-section" id="resultSection">
+            <h2>Result:</h2>
+            <p id="resultText">Enter hours and click convert</p>
+            <div class="breakdown" id="breakdown"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

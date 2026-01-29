@@ -1,0 +1,79 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and Background */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('aaa.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    background-color: whitesmoke;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    padding: 35px;
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Headings */
+h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    color: #333;
+}
+.subtitle {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Sections */
+.section {
+    margin-bottom: 30px;
+}
+
+/* Inputs */
+input[type="number"], input[type="text"] {
+    width: 80%;
+    padding: 12px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+/* Buttons */
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: grey;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: grey;
+}
+
+/* Results */
+p {
+    font-size: 16px;
+    font-weight: bold;
+    color: limegreen;
+    margin-top: 10px;
+}

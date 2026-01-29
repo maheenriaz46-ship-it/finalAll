@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Number Finder Tool</h1>
+        <p class="subtitle">Find the number next to a given number</p>
+
+        <!-- Scenario 1: Array -->
+        <div class="section">
+            <h2>Find in Array</h2>
+            <p>Array: [2, 5, 8, 10, 15]</p>
+            <input type="number" id="arrayInput" placeholder="Enter a number in array">
+            <button id="arrayBtn">Find Next Number</button>
+            <p id="arrayResult">Result will appear here</p>
+        </div>
+
+        <!-- Scenario 2: User Input -->
+        <div class="section">
+            <h2>Find Next Number (User Input)</h2>
+            <input type="text" id="userInput" placeholder="Enter any number">
+            <button id="userBtn">Find Next Number</button>
+            <p id="userResult">Result will appear here</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
